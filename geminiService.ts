@@ -2,7 +2,7 @@
 import { GoogleGenAI } from "@google/genai";
 
 export const editHouseImage = async (base64Data: string, prompt: string): Promise<string> => {
-  const ai = new GoogleGenAI({ apiKey: import.meta.env.VITE_GEMINI_API_KEY });
+  const ai = new GoogleGenAI(import.meta.env.VITE_GEMINI_API_KEY);
   
   // Clean base64 string
   const base64Content = base64Data.split(',')[1] || base64Data;
