@@ -1,0 +1,7 @@
+{
+  "name": "BrickMaster Pro: AI Facade Architect",
+  "description": "Transform your home's exterior instantly using AI. Upload a photo of your house and describe the changes you want to see, such as adding brick cladding, changing roof colors, or adding windows.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
