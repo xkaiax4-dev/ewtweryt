@@ -11,7 +11,7 @@ import {
   Sun, Moon, Settings, Globe, Link as LinkIcon, Briefcase, FileText,
   MoveHorizontal, Ruler, ArrowDown
 } from 'lucide-react';
-import { editHouseImage } from './services/geminiService';
+import { editHouseImage } from './geminiService';
 import { ImageState, CatalogItem } from './types';
 
 const TEXTS = {
